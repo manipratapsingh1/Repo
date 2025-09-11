@@ -1,0 +1,3 @@
+hoe to create a repo
+and push into a github
+using push command and how to commit a repo and how to do branching?
